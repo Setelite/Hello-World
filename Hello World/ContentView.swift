@@ -78,7 +78,7 @@ struct ContentView: View {
                     endPoint: animateHeader ? .bottomTrailing : .topLeading
                 )
                 .ignoresSafeArea()
-                // Непрерывная анимация фона помогает сделать экран «живым» без перегрузки.
+                // Непрерывная анимация фона помогает сделать экран «живым» без перегрузки. Смотрится по-современному.
                 .animation(.easeInOut(duration: 3).repeatForever(autoreverses: true), value: animateHeader)
             )
             .onAppear {
